@@ -1,4 +1,4 @@
-# Cognitive Experiment: Stroop and N-Back Tasks
+# Cognitive Experiment: Stroop Experiment and N-Back Tasks
 
 ## 1. Project Overview
 
